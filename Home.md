@@ -12,11 +12,11 @@ This project is basically to show my homework of course "Практикум на
 
 ### Utilities
 
-Function
+[Function](https://github.com/AllenOuyang/MathTaskTools4j/wiki/Function)
 
 IntegralUtil
 
-RootUtil
+[RootUtil](https://github.com/AllenOuyang/MathTaskTools4j/wiki/RootUtil)
 
 PlotUtil
 

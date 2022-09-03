@@ -26,7 +26,7 @@ ShowerBuildException
 
 ### About Homework
 
-HomeWorkShower
+[HomeWorkShower ](https://github.com/AllenOuyang/MathTaskTools4j/wiki/HomeWorkShower)
 
 HomeWorkShower1
 

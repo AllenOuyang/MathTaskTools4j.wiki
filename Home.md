@@ -14,7 +14,7 @@ This project is basically to show my homework of course "Практикум на
 
 [Function](https://github.com/AllenOuyang/MathTaskTools4j/wiki/Function)
 
-IntegralUtil
+[IntegralUtil](https://github.com/AllenOuyang/MathTaskTools4j/wiki/IntegralUtil)
 
 [RootUtil](https://github.com/AllenOuyang/MathTaskTools4j/wiki/RootUtil)
 

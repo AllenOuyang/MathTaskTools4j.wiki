@@ -10,6 +10,8 @@ This project is basically to show my homework of course "Практикум на
 
 ## Utilities
 
+## Throwables
+
 ## About Homework
 
 # Begin with some simple example 

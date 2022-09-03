@@ -28,7 +28,7 @@ ShowerBuildException
 
 [HomeWorkShower ](https://github.com/AllenOuyang/MathTaskTools4j/wiki/HomeWorkShower)
 
-HomeWorkShower1
+[HomeWorkShower1](https://github.com/AllenOuyang/MathTaskTools4j/wiki/HomeWorkShower1)
 
 ShowerFactory
 

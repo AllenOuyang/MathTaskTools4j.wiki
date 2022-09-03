@@ -38,7 +38,7 @@ a boolean value indicating if it satisfies condition 2
 
 ## root
 
-root is a function calculate the abscissa of intersection point.
+root is a function calculate the abscissa of intersection point using combined method(chord method and tangent line method)
 
 ### Parameters
 
